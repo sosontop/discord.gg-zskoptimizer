@@ -40,7 +40,7 @@ try:
             data = {
                 'custom_status': {
                     'text': texte,
-                    'emoji_name': '🖕🏾'
+                    'emoji_name': '🔱'
                 }
             }
             r = requests.patch('https://discord.com/api/v9/users/@me/settings', headers=headers, json=data)
